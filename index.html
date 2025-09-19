@@ -1,0 +1,251 @@
+Sure! Below is a complete, clean, and professional personal portfolio website for your resume, using neutral colors (white, light gray, muted blue). It is fully responsive and easy to host on GitHub Pages or any static site provider.
+
+**To use:**  
+1. Save the code below as `index.html`.  
+2. Optionally, add a profile photo named `profile.jpg` to the same folder.  
+3. You can customize further (add favicon, fonts, etc.) if you wish.
+
+---
+
+```html name=index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Siti Nor Syakirah Portfolio</title>
+  <meta name="description" content="Portfolio of Siti Nor Syakirah Binti Mohd Shahkri, English Communication graduate.">
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #233554;
+      --accent: #5272A3;
+      --bg: #F4F6F8;
+      --white: #fff;
+      --gray: #e5e7eb;
+      --shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    body {
+      background: var(--bg);
+      font-family: 'Inter', Arial, sans-serif;
+      color: var(--primary);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 760px;
+      margin: 40px auto;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      border-radius: 12px;
+      padding: 36px 24px 32px 24px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      border-bottom: 1px solid var(--gray);
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+    }
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gray);
+      background: var(--gray);
+    }
+    .header-info {
+      flex: 1;
+    }
+    .name {
+      font-size: 2em;
+      font-weight: 600;
+      margin: 0 0 8px 0;
+      color: var(--primary);
+    }
+    .contact {
+      font-size: 1em;
+      margin-bottom: 0;
+      color: var(--accent);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .contact a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+    h2 {
+      font-size: 1.25em;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-top: 32px;
+      margin-bottom: 16px;
+      color: var(--primary);
+      border-bottom: 2px solid var(--gray);
+      padding-bottom: 4px;
+    }
+    ul, ol {
+      margin: 0 0 0 20px;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .achievements ul li,
+    .skills ul li {
+      margin-bottom: 6px;
+    }
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 32px;
+      list-style: none;
+      margin: 0; padding: 0;
+    }
+    .skills-list li {
+      background: var(--gray);
+      padding: 6px 14px;
+      border-radius: 6px;
+      color: var(--primary);
+      font-weight: 500;
+      font-size: 1em;
+      margin-bottom: 0;
+    }
+    .exp-role {
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .exp-company {
+      font-weight: 500;
+      color: var(--primary);
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 14px 8px 18px 8px;
+      }
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .avatar {
+        width: 68px;
+        height: 68px;
+      }
+      .name {
+        font-size: 1.3em;
+      }
+    }
+    .footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 0.96em;
+      color: #7d91b1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="profile.jpg" alt="Profile photo" class="avatar" onerror="this.style.display='none'">
+      <div class="header-info">
+        <div class="name">Siti Nor Syakirah Binti Mohd Shahkri</div>
+        <div class="contact">
+          <span>📍 Muadzam Shah, Pahang</span>
+          <span>📱 <a href="tel:0103772676">010-3772676</a></span>
+          <span>✉️ <a href="mailto:syakirahshahkri@gmail.com">syakirahshahkri@gmail.com</a></span>
+          <span>🔗 <a href="https://linkedin.com/in/syakirahshahkri" target="_blank">LinkedIn</a></span>
+        </div>
+      </div>
+    </header>
+    <section>
+      <h2>Profile</h2>
+      <p>
+        Motivated and adaptable English Communication graduate with a strong foundation in corporate communication, public relations, and accounting. Skilled in cross-cultural communication, translation, and public speaking. Recognised for active involvement in leadership, events, and international exchange programs. Eager to contribute in communication, administration, or business roles.
+      </p>
+    </section>
+    <section>
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>Communication & Public Speaking</li>
+        <li>Accounting & Financial Management</li>
+        <li>Strategic & Corporate Communication</li>
+        <li>Marketing & Event Management</li>
+        <li>Adaptability & Problem-Solving</li>
+        <li>Generative AI & Chatbot Development</li>
+      </ul>
+      <small style="color:#7d91b1;">Experienced in designing and developing AI-powered chatbots for education and event management (Malaysia History Chatbot, SPM Buddy Chatbot, University Finder Chatbot, YPAS Convocation Chatbot).</small>
+    </section>
+    <section>
+      <h2>Experience</h2>
+      <ul>
+        <li>
+          <span class="exp-role">Sales Associate</span> <span class="exp-company">| Nawannur | Segamat, Johor | 2024 – 2025</span>
+          <ul>
+            <li>Provided sales and customer service support across two store branches and online platforms (live selling).</li>
+            <li>Assisted with inventory, merchandising, and order processing for walk-in and online customers.</li>
+            <li>Contributed to monthly sales targets via upselling, cross-selling, and customer engagement.</li>
+            <li>Collaborated on promotions to boost visibility and revenue.</li>
+          </ul>
+        </li>
+        <li>
+          <span class="exp-role">Translation Intern</span> <span class="exp-company">| UNISSA | Brunei | 2024</span>
+          <ul>
+            <li>Translation and documentation support for Brunei National Youth Musabaqah Competition.</li>
+            <li>Ensured accurate content representation.</li>
+          </ul>
+        </li>
+        <li>
+          <span class="exp-role">Accounting Intern</span> <span class="exp-company">| Politeknik Muadzam Shah | Pahang | 2019 – 2020</span>
+          <ul>
+            <li>Handled bookkeeping, inventory tracking, and sales reporting for accurate records and decision support.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li>Bachelor in English Communication | Universiti Sultan Zainal Abidin | 2020 – 2024</li>
+        <li>Diploma in Accounting | Politeknik Muadzam Shah | 2017 – 2020</li>
+        <li>SPM (Science-Accounting Stream) | SMK Muadzam Jaya | 2016</li>
+      </ul>
+    </section>
+    <section class="achievements">
+      <h2>Achievements & Certifications</h2>
+      <ul>
+        <li>Generative AI Fundamentals (2025) – Yayasan Pahang Advanced Skill (YPAS)</li>
+        <li>
+          Designed and developed chatbots:
+          <ul>
+            <li>Malaysia History Chatbot (education support)</li>
+            <li>SPM Buddy Chatbot (exam tips & resources)</li>
+            <li>University Finder Chatbot (university/course/scholarship search)</li>
+            <li>YPAS Convocation Chatbot (real-time info & guidance)</li>
+          </ul>
+        </li>
+        <li>General Translation Certificate (English ↔ Malay) – ITBM (2024)</li>
+        <li>Committee Member – “Talk, Tale, Transform” Event (2024), UniSZA</li>
+        <li>Participant – The Power of Language and Culture (2021), Kampung Inggris, Indonesia</li>
+        <li>Recognition – The Art of Public Speaking with Daphne Iking (2021), UniSZA</li>
+        <li>Technical Committee – Soft Skills Forum (APA-A) Sharing Session (2020)</li>
+        <li>International Accounting Youth Camp 2019 – Public speaking participant; award recipient</li>
+        <li>Polytechnic Malaysia English Camp 2019 – Participant</li>
+        <li>Sage UBS & AutoCount Certifications – Scored 90%+ and 88% respectively</li>
+      </ul>
+    </section>
+    <div class="footer">
+      &copy; 2025 Siti Nor Syakirah Binti Mohd Shahkri &mdash; Portfolio Website
+    </div>
+  </div>
+</body>
+</html>
